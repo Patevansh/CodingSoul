@@ -82,7 +82,7 @@ const AboutPage = () => {
         <div className="header-content">
           <h1 className="page-title">
             <span className="title-icon">ℹ️</span>
-            About DSA Visualizer Vansh
+            About DSA Visualizer
           </h1>
           <p className="page-description">
             A modern, interactive platform for learning algorithms and data structures through beautiful visualizations
